@@ -1,0 +1,174 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+    
+}
+body{
+    background-color: #f1f1f1;
+}
+
+#logo1{
+    color: #1b1b1b;
+    font-size: 30px;
+    font-weight: bold;
+}
+#logo2{
+    color: #2eca6a;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.circle{
+    clip-path: circle(50% at 50% 50%);
+}
+
+.carousel-caption{
+    position: absolute;
+    top: 30%;
+    left: 30%;
+    text-align: left;
+}
+
+.carousel-caption p{
+    font-size: 20px;
+}
+.carousel-caption h2{
+    font-size: 56px;
+     color: #2eca6a;
+}
+.carousel-caption button {
+    font-size: 20px;
+    color: #f1f1f1;
+     border: 2px solid #2eca6a;
+     border-radius: 30px;
+}
+.carousel-caption button:hover{
+    font-size: 20px;
+    color: #f1f1f1;
+    background-color: #2eca6a;
+     border: 2px solid #2eca6a;
+     border-radius: 30px;
+}
+
+.services_icon{
+    font-size: 30px;
+    color: #f1f1f1;
+    background-color: #2eca6a;
+    display: inline;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 100%;
+}
+
+.card_container{
+    padding: 30px;
+    border: 1px solid #ffffff;
+    border-radius: 10px;
+}
+
+.card_title{
+    font-size: 28px;
+    /* font-weight: bold; */
+}
+
+.agent_card{
+    /* position: absolute; */
+    margin-top: -20%;
+    margin-left: 18%;
+    /* height: 50px; */
+}
+
+.footer_icon{
+    font-size: 25px;
+    color: #2eca6a;
+    
+}
+
+.social_media_icon{
+    color: #2eca6a;
+    
+}
+
+#footer{
+    background-color: #ffffff;
+}
+
+.active_page{
+    /* text-decoration: underline; */
+    color: #2eca6a;
+    border-bottom: 2px solid #2eca6a;
+}
+
+.testi_img{
+    border-radius: 100%;
+    border: 2px solid #2eca6a;
+}
+
+.testi_p{
+    color: #2eca6a;
+}
+
+.testi_card{
+    border: 2px solid #2eca6a;
+    border-radius: 5px;
+}
+#navbar{
+    border-bottom: 1px solid #2eca6a;
+}
+
+#about_hero{
+    background-image: url(Images/hero3.jpg);
+    color: #ffffff;
+   
+}
+#breadcrumb{
+    background-color: #f1f1f1;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-weight: bold;
+}
+.bc{
+    text-decoration: none;
+    color: #2eca6a;
+}
+.about_icon{
+    color: #2eca6a;
+    font-size: 25px;
+}
+.about_img{
+    border-radius: 8px;
+}
+.about_p{
+    border-bottom: 2px solid #2eca6a;
+}
+.cards{
+    border: 2px solid #2eca6a;
+    border-radius: 5px;
+}
+
+.property_btn{
+    font-size: 14px;
+    color: #f1f1f1;
+    background-color: transparent;
+     border: 2px solid #2eca6a;
+     border-radius: 30px;
+     padding: 5px;
+     font-weight: bold;
+}
+.property_btn:hover{
+    font-size: 14px;
+    color: #f1f1f1;
+    background-color: #2eca6a;
+     border: 2px solid #2eca6a;
+     border-radius: 30px;
+     padding: 5px;
+}
+
+.form_buttton{
+    padding: 5px;
+    font-size: 16px;
+    color: #ffffff;
+    background-color: #2eca6a;
+}
